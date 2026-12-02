@@ -9,7 +9,7 @@
   "scripts": {
     "start": "electron .",
     "test": "node --test test/undian.test.js",
-    "build": "electron-packager . Pengundian-Natal --platform=win32 --arch=x64 --out=dist --overwrite --asar --app-copyright=\"Panitia Natal\" --ignore=\"^/(node_modules|dist|data|test|\\.github|\\.claude|\\.git.*|.*\\.bat|.*\\.txt|README\\.md|LICENSE)\""
+    "build": "electron-packager . Pengundian-Natal --platform=win32 --arch=x64 --out=dist --overwrite --asar --app-copyright=\"Panitia Natal\" --ignore=\"^/(node_modules|dist|data|test|\\.github|\\.claude|\\.git.*|.*\\.bat|.*\\.txt|README\\.md|AGENTS\\.md|LICENSE)\""
   },
   "devDependencies": {
     "@electron/packager": "20.3.1",
