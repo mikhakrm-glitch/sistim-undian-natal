@@ -6,7 +6,7 @@ Aplikasi pengundian nomor kupon door prize untuk acara Natal GPT. Kristus Raja T
 - **Layar undian** tampil **otomatis fullscreen di proyektor** (layar kedua/extended). Kalau proyektor dicolok atau dicabut saat aplikasi berjalan, layar undian pindah sendiri.
 - Kode **terbuka untuk umum**, supaya jemaat bisa memeriksa bahwa undian adil.
 
-🔗 **Demo untuk jemaat:** lihat bagian *About* repositori ini (link GitHub Pages).
+🔗 **Demo untuk jemaat:** https://mikhaprive-flows.github.io/pengundian-natal-gpt-tewah-2026/
 
 ## Bagaimana keadilan undian dijamin?
 
