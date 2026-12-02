@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Layar Undian Natal</title>
+  <link rel="stylesheet" href="display.css">
+</head>
+<body>
+  <canvas id="salju" class="layer"></canvas>
+  <div class="lampu" aria-hidden="true"></div>
+
+  <main class="panggung">
+    <header>
+      <h1 id="judul">Door Prize Natal 8 Desember 2026</h1>
+      <p id="subjudul" class="subjudul">GPT. KRISTUS RAJA TEWAH</p>
+      <p id="ucapan" class="ucapan">Selamat Hari Natal — Tuhan Yesus memberkati</p>
+    </header>
+
+    <section class="tengah">
+      <div class="hadiah">
+        <span class="label-hadiah">Hadiah</span>
+        <span id="hadiah" class="nama-hadiah">—</span>
+      </div>
+      <div id="gulungan" class="gulungan" aria-live="polite"></div>
+      <div id="pesan" class="pesan">Siap mengundi</div>
+    </section>
+
+    <footer>
+      <div id="daftar" class="daftar-pemenang"></div>
+    </footer>
+  </main>
+
+  <canvas id="confetti" class="layer atas"></canvas>
+
+  <!-- Panel kecil untuk mode demo jemaat (display.html?demo=1) -->
+  <div id="panelDemo" class="panel-demo" hidden>
+    <div class="baris">
+      <label>Nomor <input id="dMulai" type="number" value="1" min="0"></label>
+      <label>s/d <input id="dAkhir" type="number" value="300" min="1"></label>
+    </div>
+    <div class="baris">
+      <button id="dUndi" class="btn-undi">🎁 Coba Undi</button>
+      <button id="dReset" class="btn-kecil">Ulang</button>
+    </div>
+    <small id="dInfo"></small>
+  </div>
+
+  <script src="shared/undian.js"></script>
+  <script src="shared/bridge.js"></script>
+  <script src="shared/efek.js"></script>
+  <script src="display.js"></script>
+</body>
+</html>

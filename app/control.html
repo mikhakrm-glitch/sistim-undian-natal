@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard Pengundian Natal</title>
+  <link rel="stylesheet" href="control.css">
+</head>
+<body>
+  <header class="bar">
+    <div class="merek">🎄 <b>Dashboard Pengundian Doorprize</b></div>
+    <div id="statusLayar" class="status-layar">Memeriksa layar…</div>
+    <div class="aksi-layar">
+      <button id="btnBukaLayar" class="btn" hidden>Buka layar proyektor</button>
+      <button id="btnPindahLayar" class="btn" hidden title="Pindahkan layar undian ke monitor berikutnya">Pindah layar</button>
+      <button id="btnFullscreen" class="btn" hidden>Fullscreen</button>
+      <button id="btnMuatUlang" class="btn" hidden>Muat ulang layar</button>
+    </div>
+  </header>
+  <div id="bannerWeb" class="banner" hidden>
+    Mode demo web: buka <b>layar proyektor</b> di tab/jendela lain (tombol di kanan atas). Data hanya tersimpan di browser ini.
+  </div>
+
+  <main class="grid">
+    <!-- KIRI: pengaturan -->
+    <section class="kartu">
+      <h2>Pengaturan</h2>
+      <label>Judul di layar <input id="judul"></label>
+      <label>Sub-judul <input id="subjudul"></label>
+      <label>Ucapan <input id="ucapan"></label>
+      <div class="dua">
+        <label>Nomor awal <input id="mulai" type="number" min="0"></label>
+        <label>Nomor akhir <input id="akhir" type="number" min="1"></label>
+      </div>
+      <label>Nomor yang tidak ikut diundi
+        <input id="dikecualikan" placeholder="contoh: 13, 50-55">
+      </label>
+      <div class="dua">
+        <label>Durasi animasi (detik) <input id="durasi" type="number" min="1" max="30"></label>
+        <label class="cek"><input id="suara" type="checkbox"> Suara</label>
+      </div>
+      <label class="cek"><input id="batalKeluar" type="checkbox"> Nomor yang tidak hadir tidak ikut diundi lagi</label>
+
+      <h2>Daftar Hadiah</h2>
+      <p class="petunjuk">Klik baris untuk memilih hadiah yang sedang diundi.</p>
+      <div id="daftarHadiah" class="daftar-hadiah"></div>
+      <button id="btnTambahHadiah" class="btn">+ Tambah hadiah</button>
+    </section>
+
+    <!-- TENGAH: undian -->
+    <section class="kartu utama">
+      <div class="info-atas">
+        <div>Hadiah sekarang</div>
+        <div id="hadiahSekarang" class="hadiah-sekarang">—</div>
+        <div id="kuota" class="kuota"></div>
+      </div>
+      <div id="pratinjau" class="pratinjau">---</div>
+      <div id="statusUndi" class="status-undi">Siap mengundi</div>
+
+      <div class="tombol-utama">
+        <button id="btnUndi" class="btn-undi">🎁 UNDI <small>(Spasi)</small></button>
+        <button id="btnLewati" class="btn" hidden>Lewati animasi</button>
+      </div>
+      <div class="tombol-putusan">
+        <button id="btnSah" class="btn-sah" disabled>✔ Sah / Hadir <small>(Enter)</small></button>
+        <button id="btnTidakHadir" class="btn-batal" disabled>✖ Tidak hadir</button>
+      </div>
+      <div id="sisa" class="sisa"></div>
+    </section>
+
+    <!-- KANAN: riwayat -->
+    <section class="kartu">
+      <h2>Riwayat Undian</h2>
+      <div class="riwayat-wadah">
+        <table class="riwayat">
+          <thead><tr><th>#</th><th>Nomor</th><th>Hadiah</th><th>Status</th><th>Jam</th><th></th></tr></thead>
+          <tbody id="riwayat"></tbody>
+        </table>
+      </div>
+      <div class="baris-tombol">
+        <button id="btnEkspor" class="btn">Ekspor CSV</button>
+        <button id="btnReset" class="btn bahaya">Reset semua</button>
+      </div>
+      <p class="petunjuk" id="lokasiData"></p>
+    </section>
+  </main>
+
+  <script src="shared/undian.js"></script>
+  <script src="shared/bridge.js"></script>
+  <script src="control.js"></script>
+</body>
+</html>

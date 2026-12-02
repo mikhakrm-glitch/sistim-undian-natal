@@ -1,0 +1,31 @@
+PANDUAN PANITIA - PENGUNDIAN DOORPRIZE NATAL
+=============================================
+
+PERSIAPAN (sebelum acara)
+1. Salin folder "Pengundian-Natal-win32-x64" ke laptop gereja (misal ke Desktop).
+   Jangan memindahkan file .exe sendirian; salin SELURUH folder.
+2. Colok kabel proyektor/HDMI, lalu tekan tombol  Windows + P  -> pilih "Extend" (Perluas).
+3. Klik dua kali "Pengundian-Natal.exe".
+   - Dashboard muncul di layar laptop.
+   - Layar undian otomatis tampil penuh (fullscreen) di proyektor.
+   - Bar hijau di atas dashboard menunjukkan di layar mana layar undian tampil.
+4. Isi Pengaturan: judul, rentang nomor kupon, nomor yang tidak ikut, dan daftar hadiah
+   beserta jumlah pemenangnya. Semua tersimpan otomatis.
+5. Lakukan uji coba, lalu klik "Reset semua" sebelum acara dimulai.
+
+SAAT ACARA
+- Pilih hadiah di daftar (klik barisnya).
+- Tekan UNDI (atau tombol SPASI). Nomor berputar di proyektor lalu berhenti.
+- Jika pemilik nomor maju/hadir  -> klik "Sah / Hadir" (atau ENTER).
+- Jika tidak ada yang maju        -> klik "Tidak hadir", lalu UNDI lagi.
+- Jika kuota hadiah sudah terpenuhi, hadiah berikutnya terpilih otomatis.
+- Setelah selesai, klik "Ekspor CSV" untuk menyimpan laporan (bisa dibuka di Excel).
+
+JIKA ADA MASALAH
+- Layar undian muncul di laptop, bukan di proyektor:
+  pastikan mode "Extend" (Windows + P), lalu klik "Pindah layar".
+- Layar undian tidak fullscreen: klik "Fullscreen" di dashboard (atau F11 di layar undian).
+- Layar undian blank/aneh: klik "Muat ulang layar".
+- Aplikasi tertutup tidak sengaja: buka lagi. Semua data & riwayat tetap ada
+  (tersimpan di folder "data" di samping file .exe).
+- Salah menekan Sah/Tidak hadir: hapus baris tersebut di Riwayat (tombol x).

@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Door Prize Natal 2026 — GPT. Kristus Raja Tewah</title>
+  <style>
+    :root { --hijau: #0d4a2c; --hijau-tua: #062a1a; --emas: #ffd54a; --merah: #c62828; --kertas: #fffdf5; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font: 16px/1.6 "Segoe UI", system-ui, Arial, sans-serif; color: #1f2a24; background: #f4f1ea; }
+    header { background: radial-gradient(ellipse at 50% 0%, #146b3e, var(--hijau-tua)); color: #fff; text-align: center; padding: 48px 16px 40px; }
+    header h1 { font-family: Georgia, serif; color: var(--emas); font-size: clamp(28px, 6vw, 46px); margin: 0 0 8px; }
+    header p { margin: 0 auto; max-width: 640px; opacity: .92; }
+    main { max-width: 880px; margin: 0 auto; padding: 24px 16px 48px; }
+    .kartu { background: #fff; border: 1px solid #e2ddd1; border-radius: 14px; padding: 20px; margin: 16px 0; }
+    h2 { margin: 0 0 8px; font-size: 21px; color: var(--hijau); }
+    .tombol { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 12px; }
+    a.btn { display: inline-block; text-decoration: none; font-weight: 700; padding: 12px 20px; border-radius: 12px; }
+    a.utama { background: var(--merah); color: #fff; box-shadow: 0 4px 0 #7f1414; }
+    a.kedua { background: #e8f5e9; color: var(--hijau); border: 2px solid #a5d6a7; }
+    ol li { margin: 6px 0; }
+    code { background: #f1efe7; padding: 1px 6px; border-radius: 5px; font-size: .92em; }
+    .uji { display: flex; gap: 10px; flex-wrap: wrap; align-items: end; }
+    .uji label { display: flex; flex-direction: column; font-size: 13px; color: #6b746f; }
+    .uji input { width: 120px; padding: 8px; border: 1px solid #ccc; border-radius: 8px; font: inherit; }
+    .uji button { padding: 10px 18px; border: 0; border-radius: 10px; background: var(--hijau); color: #fff; font: inherit; font-weight: 700; cursor: pointer; }
+    #grafik { margin-top: 16px; display: grid; gap: 4px; }
+    .bar-baris { display: grid; grid-template-columns: 44px 1fr 120px; gap: 8px; align-items: center; font: 13px Consolas, monospace; }
+    .bar { height: 18px; background: linear-gradient(90deg, #43a047, #66bb6a); border-radius: 4px; }
+    #ringkas { margin-top: 10px; font-size: 14px; }
+    pre { background: #10231a; color: #d7f5e2; padding: 16px; border-radius: 12px; overflow: auto; font-size: 12.5px; line-height: 1.5; max-height: 520px; }
+    footer { text-align: center; color: #6b746f; font-size: 13px; padding: 0 16px 32px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🎄 Door Prize Natal 8 Desember 2026</h1>
+    <p style="font-weight:700;letter-spacing:.06em;margin-bottom:10px">GPT. KRISTUS RAJA TEWAH</p>
+    <p>Halaman ini dibuat supaya seluruh jemaat bisa melihat dan mencoba sendiri cara kerja aplikasi undian <b>sebelum acara</b>. Semua kodenya terbuka untuk umum.</p>
+  </header>
+
+  <main>
+    <section class="kartu">
+      <h2>1. Coba undian sendiri</h2>
+      <p>Tampilan ini sama dengan yang akan muncul di proyektor saat acara. Atur rentang nomor lalu tekan <b>Coba Undi</b> sebanyak yang Anda mau.</p>
+      <div class="tombol">
+        <a class="btn utama" href="display.html?demo=1">🎁 Coba undian (bisa di HP)</a>
+        <a class="btn kedua" href="control.html">🖥️ Simulasi dashboard panitia (laptop)</a>
+      </div>
+      <p style="font-size:13px;color:#6b746f">Simulasi dashboard: buka di laptop, lalu tekan "Buka layar proyektor" untuk membuka layar undian di jendela kedua.</p>
+    </section>
+
+    <section class="kartu">
+      <h2>2. Bagaimana nomor pemenang dipilih?</h2>
+      <ol>
+        <li>Aplikasi menyusun daftar semua nomor kupon yang <b>masih berhak</b>. Nomor yang sudah menang dikeluarkan sehingga tidak bisa menang dua kali.</li>
+        <li>Saat panitia menekan <b>UNDI</b>, komputer mengambil angka acak dari <code>crypto.getRandomValues()</code>. Ini adalah sumber acak kriptografis bawaan sistem operasi, jenis yang juga dipakai untuk keamanan perbankan dan enkripsi.</li>
+        <li>Teknik <i>rejection sampling</i> memastikan <b>setiap nomor punya peluang yang persis sama</b>.</li>
+        <li>Tidak ada daftar pemenang yang disiapkan sebelumnya. Panitia tidak bisa memilih atau mengatur nomor; aplikasi juga tidak punya fitur untuk itu.</li>
+        <li>Angka yang berputar di layar hanyalah animasi. Nomor pemenang sudah ditentukan oleh langkah 2 tepat saat tombol ditekan.</li>
+        <li>Setiap hasil undian (sah / tidak hadir) dicatat beserta jamnya dan bisa diekspor sebagai laporan.</li>
+      </ol>
+    </section>
+
+    <section class="kartu">
+      <h2>3. Uji keadilan: undi ribuan kali</h2>
+      <p>Jalankan undian berkali-kali dan lihat sendiri: setiap nomor keluar dalam jumlah yang hampir sama.</p>
+      <div class="uji">
+        <label>Jumlah nomor <input id="ujiN" type="number" value="10" min="2" max="50"></label>
+        <label>Berapa kali diundi <input id="ujiKali" type="number" value="100000" min="100" max="2000000"></label>
+        <button id="ujiJalan">Jalankan uji</button>
+      </div>
+      <div id="grafik"></div>
+      <div id="ringkas"></div>
+    </section>
+
+    <section class="kartu">
+      <h2>4. Kode undian lengkap</h2>
+      <p>Berikut isi file <code>shared/undian.js</code>, satu-satunya bagian yang menentukan pemenang. File yang sama persis dipakai di laptop saat acara.</p>
+      <pre id="kode">Memuat…</pre>
+    </section>
+  </main>
+  <footer>Kode sumber terbuka — Selamat Natal, Tuhan Yesus memberkati 🙏</footer>
+
+  <script src="shared/undian.js"></script>
+  <script>
+    fetch('shared/undian.js').then(function (r) { return r.text(); })
+      .then(function (t) { document.getElementById('kode').textContent = t; })
+      .catch(function () { document.getElementById('kode').textContent = 'Buka file shared/undian.js di repositori.'; });
+
+    document.getElementById('ujiJalan').onclick = function () {
+      var n = Math.min(50, Math.max(2, parseInt(document.getElementById('ujiN').value, 10) || 10));
+      var kali = Math.min(2000000, Math.max(100, parseInt(document.getElementById('ujiKali').value, 10) || 100000));
+      var hitung = new Array(n).fill(0);
+      var kumpulan = Undian.buatKumpulan(1, n, []);
+      for (var i = 0; i < kali; i++) hitung[Undian.undi(kumpulan).indeks]++;
+      var maks = Math.max.apply(null, hitung), harapan = kali / n;
+      var g = document.getElementById('grafik'); g.innerHTML = '';
+      hitung.forEach(function (h, i) {
+        var row = document.createElement('div'); row.className = 'bar-baris';
+        row.innerHTML = '<span>#' + (i + 1) + '</span><div class="bar" style="width:' + (h / maks * 100) + '%"></div><span>' +
+          h.toLocaleString('id-ID') + ' (' + (h / kali * 100).toFixed(2) + '%)</span>';
+        g.appendChild(row);
+      });
+      var dev = Math.max.apply(null, hitung.map(function (h) { return Math.abs(h - harapan) / harapan * 100; }));
+      document.getElementById('ringkas').innerHTML = 'Peluang ideal tiap nomor: <b>' + (100 / n).toFixed(2) +
+        '%</b>. Selisih terbesar dari ideal: <b>' + dev.toFixed(2) + '%</b> (wajar untuk keacakan; makin banyak diundi, makin kecil selisihnya).';
+    };
+  </script>
+</body>
+</html>
