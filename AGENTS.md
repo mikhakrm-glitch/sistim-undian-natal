@@ -33,9 +33,9 @@ To preview the web demo: `python -m http.server 8765 -d app`.
 
 ## Deploy
 
-- Repo: https://github.com/mikhaprive-flows/pengundian-natal-gpt-tewah-2026 (public, branch `main`).
+- Repo: https://github.com/mikhakrm-glitch/sistim-undian-natal (public, branch `main`).
 - `.github/workflows/pages.yml` runs the tests and deploys `app/` to Pages on every push that touches `app/**`.
-- Live site: https://mikhaprive-flows.github.io/pengundian-natal-gpt-tewah-2026/
+- Live site: https://mikhakrm-glitch.github.io/sistim-undian-natal/
 - Ask the user before pushing, because a push redeploys the live demo.
 
 ## Gotchas
